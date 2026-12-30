@@ -17,12 +17,12 @@
 | 文件 | 说明 |
 | --- | --- |
 | `ChemLab-0.76.1.apk` | Android 手机端 |
-| `ChemLab-0.76.1.exe` | Windows 电脑端 |
+| `ChemLab-0.76.1-Windows.zip` | Windows 电脑端压缩包，下载解压后双击 `ChemLab-0.76.1.exe` 直接玩 |
 | `ChemLab-0.76.1-Source.zip` | Godot 游戏源码与资源 |
 
 ## 完全开放，没有任何加密
 
-- APK 与 EXE **没有加壳、没有加密、没有 DRM**；
+- APK 与 EXE **没有加壳、没有加密、没有 DRM**；Windows 端已打成单个 zip，下载后解压即可直接运行；
 - 可以直接拆包、反编译、解包资源、查看脚本、替换素材、重新打包；
 - 源码压缩包可以直接用 Godot 打开、修改、重新导出；
 - 欢迎研究它的实现，也欢迎把它改成你自己的实验平台。
